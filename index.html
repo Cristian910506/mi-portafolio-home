@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- TÍTULO DE LA PESTAÑA DEL NAVEGADOR -->
+    <title>Portafolio - Cristian Tellez</title>
+
+    <!-- ENLACE AL ARCHIVO DE ESTILOS CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- FUENTES DE GOOGLE FONTS -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ==========================================
+         SECCIÓN: HEADER / NAVEGACIÓN
+         Aquí puedes cambiar el logo y los enlaces del menú superior.
+         ========================================== -->
+    <header class="header">
+        <!-- Logo Textual (Puedes cambiar tu nombre aquí si lo deseas) -->
+        <a href="#" class="logo">CRISTIAN TELLEZ</a>
+        <nav>
+            <a href="#work">Trabajo</a>
+            <a href="#about">Sobre mí</a>
+            <a href="#contact">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- ==========================================
+         SECCIÓN: HERO (PANTALLA PRINCIPAL)
+         Esta es tu presentación inicial. Aquí puedes cambiar tu título, 
+         descripción y foto personal o de un proyecto clave.
+         ========================================== -->
+    <section class="hero">
+        <div class="hero-left">
+            <!-- TÍTULO PRINCIPAL -->
+            <h1>
+                Diseñador <br>
+                <span class="outline">Gráfico</span> <br>
+                <span class="gradient">Portafolio</span>
+            </h1>
+            <!-- DESCRIPCIÓN CORTA (Puedes escribir tu propia biografía o enfoque aquí) -->
+            <p>
+                Hola, soy Cristian Tellez. Especializado en dirección creativa, branding, diseño editorial y diseño
+                digital con un enfoque en la estética minimalista y tipografía moderna.
+            </p>
+        </div>
+
+        <div class="hero-right">
+            <div class="hero-img-wrapper">
+                <!-- IMAGEN PRINCIPAL 
+                     Cambia el enlace que hay dentro de 'src=""' por la URL de 
+                     tu propia foto (o de algún trabajo tuyo). 
+                     También puedes poner una ruta local si tienes la imagen 
+                     en una carpeta (ej. src="./images/mi-foto.jpg"). -->
+                <img src="mifoto.jpg" alt="fotos de perfil ">
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         SECCIÓN: MARQUESINA ANIMADA (CINTA DE TEXTO)
+         Palabras clave sobre tu trabajo que se desplazan infinitamente.
+         Puedes cambiar estas palabras de forma que se ajusten a tus fuertes.
+         ¡Asegúrate de cambiar ambas mitades para que la animación no se corte!
+         ========================================== -->
+    <div class="marquee-container">
+        <div class="marquee-content">
+            <!-- PRIMERA MITAD -->
+            <span>Branding</span>
+
+            <span>Dirección de Arte</span>
+            <span>Tipografía</span>
+            <span>Diseño Web</span>
+
+            <!-- SEGUNDA MITAD (¡Debe ser exactamente igual que arriba!) -->
+            <span>Branding</span>
+
+            <span>Dirección de Arte</span>
+            <span>Tipografía</span>
+            <span>Diseño Web</span>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         SECCIÓN: PROYECTOS (PORTAFOLIO)
+         Aquí mostrarás tus trabajos destacados. Puedes duplicar los bloques de 'project' para añadir más.
+         ========================================== -->
+    <section class="projects" id="work">
+        <div class="section-title">Trabajos Destacados</div>
+        <div class="project-grid">
+
+            <!-- ====== PROYECTO 1 ====== -->
+            <div class="project">
+                <div class="project-img">
+                    <!-- Imagen del Proyecto 1. Cambiar el "src" por la ruta de tu imagen de proyecto -->
+                    <img src="empaque-papas.png" alt="Diseño para empaque papas ">
+                </div>
+                <div class="overlay">
+                    <!-- TÍTULO Y SUBTÍTULO DEL PROYECTO 1 -->
+                    <h2>Diseño empaque papas.</h2>
+                    <p>Diseño solicitado por el cliente para lanzamiento de producto al mercado.</p>
+                </div>
+            </div>
+
+            <!-- ====== PROYECTO 2 ====== -->
+            <div class="project">
+                <div class="project-img">
+                    <!-- Imagen del Proyecto 2 -->
+                    <img src="portada-revista.jpg" alt="portada-revista">
+                </div>
+                <div class="overlay">
+                    <!-- TÍTULO Y SUBTÍTULO DEL PROYECTO 2 -->
+                    <h2>Portada revista</h2>
+                    <p>Diseño para portada revista "DEATH METAL"</p>
+                </div>
+            </div>
+
+            <!-- ====== PROYECTO 3 ====== -->
+            <div class="project">
+                <div class="project-img">
+                    <!-- Imagen del Proyecto 3 -->
+                    <img src="foto-proyecto.jpg" alt="fotos para proyecto">
+                </div>
+                <div class="overlay">
+                    <!-- TÍTULO Y SUBTÍTULO DEL PROYECTO 3 -->
+                    <h2>Foto cuento.</h2>
+                    <p>Fotografia para proyecto final de trimestre</p>
+                </div>
+            </div>
+
+            <!-- ====== PROYECTO 4 ====== -->
+            <div class="project">
+                <div class="project-img">
+                    <!-- Imagen del Proyecto 4 -->
+                    <img src="flyer-parques-santander-100.jpg" alt="Flyer Parques">
+                </div>
+                <div class="overlay">
+                    <!-- TÍTULO Y SUBTÍTULO DEL PROYECTO 4 -->
+                    <h2>Flyer</h2>
+                    <p>Flyer Parques Santander</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================
+         SECCIÓN: DECLARACIÓN O VISIÓN DE DISEÑO
+         Aquí puedes poner una frase profunda que defina cómo ves tú el diseño.
+         ========================================== -->
+    <section class="statement" id="about">
+        <h2>
+            El diseño es la intersección entre la cultura, el lenguaje visual y el pensamiento contemporáneo.
+        </h2>
+    </section>
+
+    <!-- ==========================================
+         SECCIÓN: FOOTER / CONTACTO
+         Tus redes sociales y correo de contacto.
+         ========================================== -->
+    <footer id="contact">
+        <div class="footer-left">
+            <h3>Vamos a crear <br>algo excepcional.</h3>
+
+            <!-- CORREO ELECTRÓNICO (Cámbialo tanto en href="mailto:tu-correo" como en el texto visible) -->
+            <a href="mailto:hola@cristiantellez.com" class="email-link">tellezcristian1001@gmail.com</a>
+        </div>
+
+        <div class="footer-right">
+            <p>Conectemos</p>
+            <div class="social-links">
+                <!-- REDES SOCIALES (Cambia el '#' por la URL de tus perfiles reales) -->
+                <a href="#">Instagram</a>
+                <a href="#">Behance</a>
+                <a href="#">LinkedIn</a>
+            </div>
+
+            <!-- COPYRIGHT -->
+            <p class="copyright">© 2026 Cristian Tellez - Diseñador Gráfico</p>
+        </div>
+    </footer>
+
+    <!-- ====== CURSOR ANIMADO PERSONALIZADO ====== -->
+    <!-- Este div genera el circulo verde que sigue a tu mouse. -->
+    <div class="custom-cursor"></div>
+
+    <!-- ENLACE AL ARCHIVO JAVASCRIPT DONDE SE CONTROLAN LAS ANIMACIONES -->
+    <script src="script.js"></script>
+</body>
+
+</html>
